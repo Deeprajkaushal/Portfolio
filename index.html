@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepraj Kaushal | AI & ML Engineer</title>
+    <meta name="description" content="Portfolio of Deepraj Kaushal, an AI & Machine Learning Engineer specializing in NLP, Deep Learning, and intelligent systems.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">DK<span class="gradient-text">.AI</span></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content fade-in">
+            <h3 class="subtitle">Ex-Google Student Ambassador | B.Tech CSE (AI)</h3>
+            <h1 class="name">Hi, I'm <span class="gradient-text">Deepraj Kaushal</span></h1>
+            <h2 class="title type-wrap">AI & Machine Learning Engineer</h2>
+            <p class="description">
+                Passionate about Machine Learning, NLP, Deep Learning, and building intelligent systems. Experienced in hackathons, AI projects, and end-to-end ML development.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="https://github.com" target="_blank" class="btn btn-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank" class="btn btn-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="btn btn-outline" download>Download Resume <i class="fas fa-download"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title"><span class="gradient-text">About Me</span></h2>
+        <div class="about-container glass-card fade-in">
+            <p>
+                I am a Computer Science Engineering student specializing in Artificial Intelligence at BBD University. I have a strong foundation in Machine Learning and am actively diving deeper into Deep Learning and advanced neural architectures. I am also an active member of the Google Developer Forum and enjoy tackling datasets on Kaggle to solve real-world problems through data-driven intelligent systems.
+            </p>
+        </div>
+        
+        <!-- Animated Counters -->
+        <div class="stats-container fade-in" id="stats">
+            <div class="stat-item glass-card">
+                <h3 class="counter" data-target="7">0</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="stat-item glass-card">
+                <h3 class="counter" data-target="2">0</h3>
+                <p>Research Papers</p>
+            </div>
+            <div class="stat-item glass-card">
+                <h3 class="counter" data-target="5">0</h3>
+                <p>Hackathons</p>
+            </div>
+            <div class="stat-item glass-card">
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Certifications</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+        <div class="skills-grid">
+            <div class="skill-category glass-card fade-in">
+                <h3><i class="fas fa-code"></i> Programming</h3>
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card fade-in" style="transition-delay: 0.1s;">
+                <h3><i class="fas fa-brain"></i> Machine Learning</h3>
+                <div class="skill-tags">
+                    <span>Scikit-Learn</span>
+                    <span>XGBoost</span>
+                    <span>PyTorch</span>
+                    <span>NumPy</span>
+                    <span>Pandas</span>
+                    <span>Matplotlib</span>
+                    <span>Seaborn</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card fade-in" style="transition-delay: 0.2s;">
+                <h3><i class="fas fa-tools"></i> Tools</h3>
+                <div class="skill-tags">
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>VS Code</span>
+                    <span>Antigravity</span>
+                </div>
+            </div>
+            <div class="skill-category glass-card fade-in" style="transition-delay: 0.3s;">
+                <h3><i class="fas fa-laptop-code"></i> Development</h3>
+                <div class="skill-tags">
+                    <span>Google Maps API</span>
+                    <span>FastAPI</span>
+                    <span>Streamlit</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        
+        <div class="project-filters fade-in">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ml">ML / AI</button>
+            <button class="filter-btn" data-filter="dev">Development</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card fade-in" data-category="ml">
+                <div class="project-header">
+                    <span class="project-status in-progress">In Progress</span>
+                    <div class="project-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Intelligent Job Recommendation System</h3>
+                <p>An end-to-end NLP-based recommendation system that analyzes resumes, extracts skills using NLP, matches candidates with job descriptions, and recommends the most relevant jobs.</p>
+                <div class="project-metrics">
+                    <div class="metric"><span class="val">94.1%</span> Accuracy</div>
+                    <div class="metric"><span class="val">0.915</span> F1 Score</div>
+                    <div class="metric"><span class="val">89%</span> Hit Rate</div>
+                </div>
+                <div class="tech-stack">
+                    <span>Python</span><span>Scikit-Learn</span><span>TF-IDF</span><span>Sentence Transformers</span><span>FastAPI</span><span>Streamlit</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card fade-in" data-category="ml">
+                <div class="project-header">
+                    <span class="project-status completed"><i class="fas fa-check"></i></span>
+                    <div class="project-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Jarvis Voice Assistant</h3>
+                <p>Voice-controlled AI assistant capable of web search, system automation, command execution, and productivity tasks.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>SpeechRecognition</span><span>pyttsx3</span>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card fade-in" data-category="ml">
+                <div class="project-header">
+                    <span class="project-status completed"><i class="fas fa-check"></i></span>
+                    <div class="project-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Auto Reply Bot</h3>
+                <p>Rule-based NLP chatbot capable of contextual automated responses using intelligent keyword detection.</p>
+                <div class="tech-stack">
+                    <span>Python</span><span>NLP</span><span>Automation</span>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card glass-card fade-in" data-category="dev">
+                <div class="project-header">
+                    <span class="project-status completed"><i class="fas fa-check"></i></span>
+                    <div class="project-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>Territory Go</h3>
+                <p>Location-based strategy game featuring geo-zone capture mechanics, challenges, and real-world rewards integration.</p>
+                <div class="tech-stack">
+                    <span>Flutter</span><span>Firebase</span><span>Google Maps API</span>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card glass-card fade-in" data-category="ml">
+                <div class="project-header">
+                    <span class="project-status completed"><i class="fas fa-check"></i></span>
+                    <div class="project-links">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <h3>ML Classification Pipeline</h3>
+                <p>End-to-end supervised learning workflow including EDA, feature engineering, model training, evaluation, and ensemble learning.</p>
+                <div class="tech-stack">
+                    <span>Scikit-Learn</span><span>Random Forest</span><span>AdaBoost</span><span>XGBoost</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="section">
+        <h2 class="section-title"><span class="gradient-text">Research</span> Publications</h2>
+        <div class="research-grid">
+            <div class="research-card glass-card fade-in">
+                <div class="research-meta">
+                    <span class="publication-badge"><i class="fas fa-book"></i> IEEE Conference</span>
+                    <span class="year-badge">2026</span>
+                </div>
+                <h3>AI-Powered Job Recommendation Using Resume Skill Extraction and Semantic Similarity Matching</h3>
+                <p class="status-text in-progress-text"><i class="fas fa-spinner fa-spin"></i> In Progress</p>
+                <p class="abstract">An NLP-driven recommendation framework that extracts skills from resumes and matches candidates with suitable job roles using semantic similarity techniques.</p>
+                <a href="#research" class="read-more">View Details <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="research-card glass-card fade-in" style="transition-delay: 0.1s;">
+                <div class="research-meta">
+                    <span class="publication-badge"><i class="fas fa-book"></i> IRJET / IJRAR</span>
+                    <span class="year-badge">2026</span>
+                </div>
+                <h3>Comparative Analysis of Machine Learning Algorithms for Employee Attrition Prediction</h3>
+                <p class="status-text in-progress-text"><i class="fas fa-spinner fa-spin"></i> In Progress</p>
+                <p class="abstract">Comparative evaluation of Logistic Regression, Decision Trees, Random Forests, XGBoost, and SVM for employee attrition prediction and workforce analytics.</p>
+                <a href="#research" class="read-more">View Details <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="section">
+        <h2 class="section-title">Honors & <span class="gradient-text">Achievements</span></h2>
+        <div class="achievements-list">
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fab fa-google"></i></div>
+                <div class="achievement-content">
+                    <h3>Ex-Google Student Ambassador</h3>
+                    <p>Representing Google programs, organizing tech events, and fostering developer communities.</p>
+                </div>
+            </div>
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fas fa-users"></i></div>
+                <div class="achievement-content">
+                    <h3>Google Developer Forum</h3>
+                    <p>Active member contributing to developer discussions and community learning.</p>
+                </div>
+            </div>
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fab fa-kaggle"></i></div>
+                <div class="achievement-content">
+                    <h3>Kaggle Enthusiast</h3>
+                    <p>Actively participating in data science challenges and analyzing complex datasets.</p>
+                </div>
+            </div>
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fas fa-trophy"></i></div>
+                <div class="achievement-content">
+                    <h3>Invedx Hackathon</h3>
+                    <p>Active Participant</p>
+                </div>
+            </div>
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fas fa-medal"></i></div>
+                <div class="achievement-content">
+                    <h3>GUVI-HCL Hackathon</h3>
+                    <p>Active Participant</p>
+                </div>
+            </div>
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fas fa-code"></i></div>
+                <div class="achievement-content">
+                    <h3>Superhack Hack2Skill</h3>
+                    <p>Active Participant</p>
+                </div>
+            </div>
+            <div class="achievement-item glass-card fade-in">
+                <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+                <div class="achievement-content">
+                    <h3>CodeRush 2.0</h3>
+                    <p>Active Participant</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section">
+        <h2 class="section-title"><span class="gradient-text">Journey</span> & Timeline</h2>
+        <div class="timeline-container fade-in">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2026</div>
+                    <h3>Research Publications</h3>
+                    <p>Targeting IEEE & IRJET for research on NLP-driven systems and ML attrition prediction.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2026</div>
+                    <h3>CodeRush 2.0</h3>
+                    <p>Showcasing Territory Go location-based strategy game.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2025</div>
+                    <h3>Ex-Google Student Ambassador</h3>
+                    <p>Selected as a campus ambassador for Google developer programs.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2025</div>
+                    <h3>Hackathons</h3>
+                    <p>Participated in GUVI-HCL Hackathon and Superhack Hack2Skill, building innovative solutions.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-year">2024</div>
+                    <h3>Started B.Tech CSE (AI)</h3>
+                    <p>Began my journey in Computer Science Engineering with a specialization in Artificial Intelligence at BBD University.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="contact-container glass-card fade-in">
+            <div class="contact-info">
+                <p class="contact-desc">I am currently looking for internship opportunities and open to exciting AI/ML projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <div class="contact-links">
+                    <a href="mailto:contact@deepraj.com" class="contact-link"><i class="fas fa-envelope"></i> Email Me</a>
+                    <a href="https://linkedin.com" target="_blank" class="contact-link"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="https://github.com" target="_blank" class="contact-link"><i class="fab fa-github"></i> GitHub</a>
+                    <div class="contact-link non-clickable"><i class="fas fa-map-marker-alt"></i> India</div>
+                </div>
+                <a href="mailto:contact@deepraj.com" class="btn btn-primary contact-btn">Say Hello <i class="fas fa-paper-plane"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-quote">"Building intelligent systems that solve real-world problems."</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="footer-copyright">&copy; 2026 Deepraj Kaushal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
